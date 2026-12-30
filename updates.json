@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.7.9",
-  "file": "app-0.7.9.locked",
-  "size": 4802916,
-  "sha": "e203632db502c2e057bf7cd3d8d077b723c40746d320bc0da30c910f386a5f0e",
-  "text": "A newer version of a game now has its own Download button on the Games page. Test versions are marked as test versions.",
+  "version": "0.7.10",
+  "file": "app-0.7.10.locked",
+  "size": 4807012,
+  "sha": "d248fb3217c166fc59b335002c76850db6fdd997426d9b50a2fd149043ddc72e",
+  "text": "New games can join the app without waiting for a new version of it. Works on Android 10, 11 and 12 again.",
   "keys": {
-   "app": "0rxnWpmlsahKVoUe/YL2fCRfq99VShCBFVWwqNqQGFG5nqJJF5lnPDpqWyNIidDpLEKfqVmb4RzI61fz"
+   "app": "EMzwMBJRnLrA8ce40hX2uBK1OJzx8qmlPHRyrTVpPl+F319WOuPNtGYECPBjCgNK/8nrCpFwmSL6LVV6"
   }
  },
  "fpv-sluggers": {
