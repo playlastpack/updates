@@ -38,14 +38,14 @@
   }
  },
  "fpv-gate-crashers": {
-  "version": "1.7",
-  "file": "fpv-gate-crashers-1.7.locked",
-  "size": 9398357,
-  "sha": "c1e27055f2fb997bf6b4e2f428ea47e58190f830acd23fd8f7571b5a7aed6fdb",
-  "text": "All twelve modes for one player. Modes for two players are shown in gray. New card picture. Clearer steps for the first test.",
+  "version": "1.9",
+  "file": "fpv-gate-crashers-1.9.locked",
+  "size": 9596116,
+  "sha": "84ae9a7a015c423f0572d66be6056a0bfdd79fdd6d73bc4f0efc0ae2aef27a92",
+  "text": "Gate size: make the gates smaller or larger, also during a race. Free Roam: fly the gates that you already printed, in any order.",
   "test": true,
   "keys": {
-   "1.4": "TtQ2sfpcgJYLD1oxlLyRxDlyuNhbtZfF119BA6TrEh+oWcznay4HG/nkPD8zU4AiP207YNj6QOgqB8Rh"
+   "1.8": "XiBw7jbXDsXE8cBWIL2DNkfCUJcvK17U0dpUwfhEbFvkkZkA/VujvSumRKCPeI20VPWDMuxpcp3AFGkI"
   }
  }
 }
