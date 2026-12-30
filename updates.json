@@ -21,5 +21,17 @@
    "1.41": "9Fog3eLdFEIayMnk/H/DMJRkqqBlU0qw71XV/F1RNrXQPz8tSSYxNE/whND+jumnhZLMMNfLGcMRxXAl",
    "1.42": "EKJsuHXTSPSZgOI4wlOK7YpcAnTD5hc36pg6Ufzr11yQjtWfgJtPF0PUvaFfv/E8jDtB6JoZOtDEbLcc"
   }
+ },
+ "standsmith": {
+  "version": "0.11",
+  "file": "standsmith-0.11.locked",
+  "size": 871995,
+  "sha": "52aa0479978144c34eff9c9d48de7883c3417da1e61d333e94c10490afb77138",
+  "text": "Join the parts with M3 screws, printed pegs that click in, or printed screws with a printed key. On Windows it now installs with an icon and updates itself.",
+  "test": true,
+  "keys": {
+   "0.10.1": "1DmYPT3y+eF8aSvt2vMjo/uahPVuZmomG8ZbgyBCs4HF5idonGrPscTmZEDW+10dgMjBbunkhaZ3/2U9",
+   "0.10": "Bd4wX+Kds1VEeg4jujaCrujmfkpY5UNG+ThpkP2R+/XRNauTiB077IQ+XEBiqEy1l/NFeN5Nf1zxOPAg"
+  }
  }
 }
