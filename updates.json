@@ -10,16 +10,17 @@
   }
  },
  "fpv-sluggers": {
-  "version": "1.44",
-  "file": "fpv-sluggers-1.44.locked",
-  "size": 12618789,
-  "sha": "50027758e22a8279dcd1081d5778a4ad7c863c8c598633fb1ceafec8c931e9d2",
-  "text": "No time limit: fight until the boss is beaten or your battery is done. Music in the menu and the fight. Play from the computer by cable or over Wi-Fi.",
+  "version": "1.45",
+  "file": "fpv-sluggers-1.45.locked",
+  "size": 12621548,
+  "sha": "5524d4ad5c87cbfe87e846762b1cbc87f4c16599238a918e7297d36723ed004f",
+  "text": "Victory and defeat screens. Your health no longer comes back during a fight, and bosses hit harder.",
   "test": true,
   "keys": {
-   "1.40": "AwNNj8nnTbmoNSRDJW5K7cyluY2RVqgPk5Z3iKrvHMkHi4HPiWcOm1e9TtGmKmV8JbXrwdICeEIyqU1k",
-   "1.41": "9Fog3eLdFEIayMnk/H/DMJRkqqBlU0qw71XV/F1RNrXQPz8tSSYxNE/whND+jumnhZLMMNfLGcMRxXAl",
-   "1.42": "EKJsuHXTSPSZgOI4wlOK7YpcAnTD5hc36pg6Ufzr11yQjtWfgJtPF0PUvaFfv/E8jDtB6JoZOtDEbLcc"
+   "1.40": "HVRkANFNmWQZ5tLd/mpIs+1/8WPaz9r8xASplwa1HCHG1aor9lZGv6iZOZ4laEiCmIPXSnUaUpwmlCGl",
+   "1.41": "WCzPcillYZDo0/0tPSAmLrRikr5eAOkYo6/DhXgTO6BAlbLuYq64w6+NPyARmUvfQOq3FV0FuOZkBOHW",
+   "1.42": "PRL+o+t1qh/oMd7wDl9+Pf45jXMRjYXVKRoYsZBTwLc1BPmk6cNDjwexTKpzdsv5UmZnE2+j1AKFOMOD",
+   "1.44": "vdu6BQZEw7C4Psb/Kaq9t905tVSRyUHWWPXPn5PHeXKT3kviVpt1y9uysi95y1GvoKgifWvOi6isEOaC"
   }
  },
  "standsmith": {
