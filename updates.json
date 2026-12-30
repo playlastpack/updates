@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.6",
-  "file": "app-0.8.6.locked",
+  "version": "0.8.7",
+  "file": "app-0.8.7.locked",
   "size": 13724361,
-  "sha": "689d45feb81085ed6ecdae8b5a58badf4fe3493f5dd47cc1f53aba816ad61715",
-  "text": "Goggles setup is the first thing a new phone shows. New picture for FPV Gate Crashers. Small repairs.",
+  "sha": "88336bc330fc0b7cbc721a1f7db8f775fe3e24b9c18931f50d9c596cca9c4b74",
+  "text": "The Library shows new versions sooner. Small repairs.",
   "keys": {
-   "app": "HxQTOOJSCTc1k199toIIlUtxyXh9XYoeVwTdCvquvq6h/qV5wgPwy/Ae/Ip4p6bHB4hawEevESm6ktmV"
+   "app": "Wkf0Fx/oCcB4xMZP2bE3OYwZXSnZxQIHJMpeTokQRM5AbeyZ6GisCiIf1O/R/oGv+AWeQv8ygS7j+zeC"
   }
  },
  "fpv-sluggers": {
