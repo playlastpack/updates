@@ -10,19 +10,20 @@
   }
  },
  "fpv-sluggers": {
-  "version": "1.47",
-  "file": "fpv-sluggers-1.47.locked",
-  "size": 12641469,
-  "sha": "a4e498ceceee888b7fd9b91f25f51ea4075d73e8e664ac977e3d94e86d430c79",
-  "text": "Boss size: make the bosses smaller or larger, also during a fight. The fight stands still while the Display panel is open. Bosses hit harder: missiles and rockets cost 20 health, and there is more machine gun fire.",
+  "version": "1.48",
+  "file": "fpv-sluggers-1.48.locked",
+  "size": 12641301,
+  "sha": "d29e2f37f0786a1c8666d2d254a1553567ef16e01302d84f7bb8bd43e9830e5a",
+  "text": "More machine gun rounds hit. Hits count at once when you come back to a boss you left. The fight also pauses when the Display panel was already open at the start.",
   "test": true,
   "keys": {
-   "1.40": "6kGtlFsKwrDWdWXaAD9Y+26axk1eAyNIvZCC6q3wBNreHMEWe12bbcax1/wHeQkxIanq6PH735BwQdaZ",
-   "1.41": "qMePVODLr8lpYObiPg8zUYtoKlcqx3xcE8Lq7cNdGP91+oq/uff/+wsQk6/Ghcia8wOXp+J9XAG4QSzi",
-   "1.42": "q9wDVKRdvJc/b7KoSzAI+KwwXfRATVHs8dTXeBiEVzEdfpNWz1uy8u1LJeTBITeOI8bCQ4WzhpUOhS7y",
-   "1.44": "17TwKF5SQSNT+00re9gdvMUBVuLnxKCzE+IW8RkhpqscM2iF2c0LuU4HiM4wiesVVqGVrs53P6ToYheR",
-   "1.45": "tdxEt+94IQSvxj2y3mp6FeebRWxyXRCjlqhZF6+7znsXkPsMXMQ8RtKcAtqFGXpM2bf7W6YDiUc3UQBi",
-   "1.46": "mbedcFiY5mWBsRyk2J/bvPwYpNBqNqsv5XHwHzilAh8IDtqxwclgUI/YGoZLJYBOg/FPUCMTIzBlUkNr"
+   "1.40": "ewircr1wTpSZe0Kh9cuIkDMOPxKNzWV6plk3CE4jEe3ZU4IBQ5gn7icpLlSEHLmI+inkaoD41WIYoL6x",
+   "1.41": "YerFBpQweTzMaplm0WLHCUwdKk+2iB3g8k9eZQXazKnSbBWiGhB9TgLlg4i0Rr+hxyUeaL+e0SBGtl74",
+   "1.42": "1TK2VdkLqYgLiWOFJcuYUICnYVj+p50eAaj8t+g7v0VAINFbIvpXcnavXsD3lCm67OME38TiAo2sM0to",
+   "1.44": "JJdH9gHf6CRc4W7WtR8WzREBQt1lI2l3hQK/TLQNa1avgYRjU2vGUnpyIZGkmqHN/k/JuqB7Ooh9qZCK",
+   "1.45": "HZHNq6A/rfN85dOI2V7MhYHtrwKhquoOJLhidZCl/TxehnJ9okfXczQywo4HlFxYePvKjb1V8hd/pJhV",
+   "1.46": "fhKhoU53KJEk1pmuBZwZgeNVukT5KCrbC/fa69fmBLtjLMaSpAsj8RK16NpK/2FB/ORXQfMKtIAKzFAU",
+   "1.47": "H6Hi8tZmDehZXb1qewWz8ByFllqZZxQH5nIdLhKNEWBnN8r3gyuTVz7tU6CNFMBu/6hOjjW3FdSqVFLc"
   }
  },
  "standsmith": {
