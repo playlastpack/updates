@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.4",
-  "file": "app-0.8.4.locked",
-  "size": 13716106,
-  "sha": "66dcaa9d80e667d4bc8ab68f5da809f7f28e050853842e74da04571ac8443b43",
-  "text": "New picture for FPV Gate Crashers. An expansion stays whole when the phone stops while it is being replaced.",
+  "version": "0.8.6",
+  "file": "app-0.8.6.locked",
+  "size": 13724361,
+  "sha": "689d45feb81085ed6ecdae8b5a58badf4fe3493f5dd47cc1f53aba816ad61715",
+  "text": "Goggles setup is the first thing a new phone shows. New picture for FPV Gate Crashers. Small repairs.",
   "keys": {
-   "app": "+usJ4IduBFSj1EC7N6su1ltFw9ZnaCnaBCqH++Oe6TYY72j/2boZ5wUQc8e5OHSCUVb98nEgHeuaCMrE"
+   "app": "HxQTOOJSCTc1k199toIIlUtxyXh9XYoeVwTdCvquvq6h/qV5wgPwy/Ae/Ip4p6bHB4hawEevESm6ktmV"
   }
  },
  "fpv-sluggers": {
