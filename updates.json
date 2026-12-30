@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.7.11",
-  "file": "app-0.7.11.locked",
+  "version": "0.7.12",
+  "file": "app-0.7.12.locked",
   "size": 4807012,
-  "sha": "36cd47222fe6bbcd4532591ce0346d5578c331cfa87e52f281ce2c14630dd621",
-  "text": "Updates Standsmith too, also when you added it before our games were signed.",
+  "sha": "4a4c40f6b8800f0df967bf72391979c04009cfac284fd73a8bc6760785c1af98",
+  "text": "A new game in test can now come straight to this app: its card shows a Download button.",
   "keys": {
-   "app": "yVTeS+5/xqIX32ETjrnDgMIe6BMKX03ifLj5NFko2wQZFIMa96Ue2NdUQwf9NLZhZInf+kECre9uoFKD"
+   "app": "cA31rGcDN2hKCe6rtFm+SYKz4MQDwVCQs8HagRjMsQW3R1iUuqCJR2c0Yn8PkM8phfpKZ5XecL6KWYxr"
   }
  },
  "fpv-sluggers": {
