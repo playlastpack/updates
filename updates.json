@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.8",
-  "file": "app-0.8.8.locked",
+  "version": "0.8.9",
+  "file": "app-0.8.9.locked",
   "size": 13732618,
-  "sha": "c498a60a74f3856a0c4afeac23beed7bf3cff12a1d87547c9a375f3663ae2604",
-  "text": "The goggles setup comes first and shows one step at a time, for phone or computer, Wi-Fi or cable. The newest Goggles Setup is inside.",
+  "sha": "321ca0ebd51d3d737194608ad1321d57a869ac17f0737feb486cb7e6612721f2",
+  "text": "The goggles setup inside can now add analog video. Clearer words about Phone link in the goggles.",
   "keys": {
-   "app": "IR9tJGqRNUa1XBurJN5JAMJ7TR/sLDJWQ0zh442GBo8+s8f4lRYGsoF1zHSp6kPqKAy7MAMAHggrCAk2"
+   "app": "/zEU1ytMXBV2dSk4gU3ui/7a9z9EXoBQ7kgB7WSiinDGJsyaWjAgz6Q6FSvAU9uvOtYXXLhj67kQsQri"
   }
  },
  "fpv-sluggers": {
