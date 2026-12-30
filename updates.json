@@ -33,21 +33,5 @@
    "0.10.1": "1DmYPT3y+eF8aSvt2vMjo/uahPVuZmomG8ZbgyBCs4HF5idonGrPscTmZEDW+10dgMjBbunkhaZ3/2U9",
    "0.10": "Bd4wX+Kds1VEeg4jujaCrujmfkpY5UNG+ThpkP2R+/XRNauTiB077IQ+XEBiqEy1l/NFeN5Nf1zxOPAg"
   }
- },
- "fpv-gate-crashers": {
-  "version": "1.4",
-  "file": "fpv-gate-crashers-1.4.locked",
-  "size": 9126430,
-  "sha": "52af7838edf9177e9f6199e0ba5ccd7ac048acc1a9877b541ecf3256049e10fd",
-  "text": "Race through gates that open and close, from the phone or the computer. Three modes: Repeat, Last Door, Time Attack. Three tracks: Training, Megalith, Sci-Fi. Print codes saves the pages as one PDF.",
-  "first": {
-   "fpv-sluggers": {
-    "1.42": "tNH+/Y05ZwfrfP8StsNrEKa7XDF8UtQCiSQHzgj8dzFlFJSnDH1Nbu5fZ8Klz1p6uzRN5274p3UYgls8",
-    "1.44": "+rYceWHuxDOmw1XgmC5Lqrl1mhaAEcZO8LT0AN6ngIjzVHL+wualtZwBEFd0Z199oZvCrKJhHod9CI2b"
-   }
-  },
-  "name": "FPV Gate Crashers",
-  "test": true,
-  "keys": {}
  }
 }
