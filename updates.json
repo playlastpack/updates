@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.2",
-  "file": "app-0.8.2.locked",
-  "size": 13630090,
-  "sha": "1e0fed114288e34e14eb3ff926e9f584e745686d0f9d191952aab666d78f0f5b",
-  "text": "Move the parts of the goggles display during a fight, with the Display button. Goggles Setup 1.0.1 is now inside, and the Goggles page tells you how to open it on Windows.",
+  "version": "0.8.3",
+  "file": "app-0.8.3.locked",
+  "size": 13621898,
+  "sha": "6aa7542a31020c0de4213cecabdb11e32692efd7529efe608b6cfe26cdad26fe",
+  "text": "Fights can be played with the phone sideways. New picture for FPV Gate Crashers. Ready for expansions: add the file, and the Library shows it under its game. Updates come from our own web address.",
   "keys": {
-   "app": "nksymzLtZfwxBxQ5R4d29Tbk9lAfB1hYLr61E0kLZ/cKGxf7V8tNhUpdCdwFzJeyYQcLB/UJzepGrdXu"
+   "app": "QUKoKDWiCeT5YPvTAuaU5ztagznuacI5PRyv//Tv272f/8yb/OxjrZmk4V6jHSm+NyC+ZC2E14TFTjqA"
   }
  },
  "fpv-sluggers": {
