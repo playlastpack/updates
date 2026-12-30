@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.0",
-  "file": "app-0.8.0.locked",
-  "size": 4983434,
-  "sha": "af331ec2d8b3f124b066cfd2f674ce2c5f81431fd4a9b3ef8eeb78b05cd77562",
-  "text": "New Marketplace for games, expansions and tools, with prices and what comes next. Your Library shows what is on this phone, with Play, versions and updates. A downloaded game file can be opened straight in Last Pack.",
+  "version": "0.8.2",
+  "file": "app-0.8.2.locked",
+  "size": 13630090,
+  "sha": "1e0fed114288e34e14eb3ff926e9f584e745686d0f9d191952aab666d78f0f5b",
+  "text": "Move the parts of the goggles display during a fight, with the Display button. Goggles Setup 1.0.1 is now inside, and the Goggles page tells you how to open it on Windows.",
   "keys": {
-   "app": "MNWUaUMQzNycG6skn07gQytPzVkmlrVdeH+1RptxWxGfbJFxbN7uKSR+rM6rpMzZvjibzY8JgAPdKwmA"
+   "app": "nksymzLtZfwxBxQ5R4d29Tbk9lAfB1hYLr61E0kLZ/cKGxf7V8tNhUpdCdwFzJeyYQcLB/UJzepGrdXu"
   }
  },
  "fpv-sluggers": {
