@@ -50,14 +50,14 @@
   }
  },
  "setup": {
-  "version": "1.0.3",
-  "file": "setup-1.0.3.locked",
-  "size": 18034204,
-  "sha": "35749c13171d1f0fb81ee107df5fc24177960f177f6b30431cc782b1b90dca03",
-  "text": "One step on each screen, and the next one opens when it has worked. The Windows step can no longer be missed. Look again, when the goggles are not found.",
-  "sig": "MEUCICNsBixoHtX4jGGoI07pYAwFdcOpA/K9Nj3FyrtrXmvvAiEAkmx2aIitcY5l6FQEWXq1LdsR8a61EkcycH2F98p3+CY=",
+  "version": "1.0.4",
+  "file": "setup-1.0.4.locked",
+  "size": 18036764,
+  "sha": "3433ef2402af089389b12fe49a4c905362c90ac737064790cb30671f7c669c0d",
+  "text": "It can add analog video now, for new goggles and for ones that are set up already.",
+  "sig": "MEUCIDV9sExUS5biUrTMyLox8waGEllqZQKRz+8vQQBhv1SCAiEA1hDaI6/6MniRsOKc26wYusLCChxUZ3irX/bwkqIri90=",
   "keys": {
-   "setup": "B8m9sPUck2fUy82gbiFrRsW/s2QFH95Vy27QAdSX2neGfeOTmjysUycqT28QxAhDqfepnbVbpkk5n7Z7"
+   "setup": "RtUs3Akfwp5oyPohzsNXsPPwz80zhY4K5AVh1IzhcXkg1cwMaEmQLPXRLintJm3jtkOBPIq916gf5y70"
   }
  }
 }
