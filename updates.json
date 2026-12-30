@@ -34,5 +34,16 @@
    "0.10.1": "1DmYPT3y+eF8aSvt2vMjo/uahPVuZmomG8ZbgyBCs4HF5idonGrPscTmZEDW+10dgMjBbunkhaZ3/2U9",
    "0.10": "Bd4wX+Kds1VEeg4jujaCrujmfkpY5UNG+ThpkP2R+/XRNauTiB077IQ+XEBiqEy1l/NFeN5Nf1zxOPAg"
   }
+ },
+ "fpv-gate-crashers": {
+  "version": "1.7",
+  "file": "fpv-gate-crashers-1.7.locked",
+  "size": 9398357,
+  "sha": "c1e27055f2fb997bf6b4e2f428ea47e58190f830acd23fd8f7571b5a7aed6fdb",
+  "text": "All twelve modes for one player. Modes for two players are shown in gray. New card picture. Clearer steps for the first test.",
+  "test": true,
+  "keys": {
+   "1.4": "TtQ2sfpcgJYLD1oxlLyRxDlyuNhbtZfF119BA6TrEh+oWcznay4HG/nkPD8zU4AiP207YNj6QOgqB8Rh"
+  }
  }
 }
