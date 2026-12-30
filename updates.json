@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.7.8",
-  "file": "app-0.7.8.locked",
+  "version": "0.7.9",
+  "file": "app-0.7.9.locked",
   "size": 4802916,
-  "sha": "8ee6b6d6f6428dad8dd43c45f196f227318572768e05c9a239bd685fd4eb5e38",
-  "text": "In a fight, Back asks first, so a slip of the thumb no longer ends it.",
+  "sha": "e203632db502c2e057bf7cd3d8d077b723c40746d320bc0da30c910f386a5f0e",
+  "text": "A newer version of a game now has its own Download button on the Games page. Test versions are marked as test versions.",
   "keys": {
-   "app": "gsC/y2oluk6lkngGYETySQrO9TKJ9O9fVUSJe7g52aPQkiuYilBnrhBrQc50Dk6iH6yGihTkB0HN782f"
+   "app": "0rxnWpmlsahKVoUe/YL2fCRfq99VShCBFVWwqNqQGFG5nqJJF5lnPDpqWyNIidDpLEKfqVmb4RzI61fz"
   }
  },
  "fpv-sluggers": {
