@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.3",
-  "file": "app-0.8.3.locked",
-  "size": 13621898,
-  "sha": "6aa7542a31020c0de4213cecabdb11e32692efd7529efe608b6cfe26cdad26fe",
-  "text": "Fights can be played with the phone sideways. New picture for FPV Gate Crashers. Ready for expansions: add the file, and the Library shows it under its game. Updates come from our own web address.",
+  "version": "0.8.4",
+  "file": "app-0.8.4.locked",
+  "size": 13716106,
+  "sha": "66dcaa9d80e667d4bc8ab68f5da809f7f28e050853842e74da04571ac8443b43",
+  "text": "New picture for FPV Gate Crashers. An expansion stays whole when the phone stops while it is being replaced.",
   "keys": {
-   "app": "QUKoKDWiCeT5YPvTAuaU5ztagznuacI5PRyv//Tv272f/8yb/OxjrZmk4V6jHSm+NyC+ZC2E14TFTjqA"
+   "app": "+usJ4IduBFSj1EC7N6su1ltFw9ZnaCnaBCqH++Oe6TYY72j/2boZ5wUQc8e5OHSCUVb98nEgHeuaCMrE"
   }
  },
  "fpv-sluggers": {
