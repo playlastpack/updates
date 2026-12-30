@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.7",
-  "file": "app-0.8.7.locked",
-  "size": 13724361,
-  "sha": "88336bc330fc0b7cbc721a1f7db8f775fe3e24b9c18931f50d9c596cca9c4b74",
-  "text": "The Library shows new versions sooner. Small repairs.",
+  "version": "0.8.8",
+  "file": "app-0.8.8.locked",
+  "size": 13732618,
+  "sha": "c498a60a74f3856a0c4afeac23beed7bf3cff12a1d87547c9a375f3663ae2604",
+  "text": "The goggles setup comes first and shows one step at a time, for phone or computer, Wi-Fi or cable. The newest Goggles Setup is inside.",
   "keys": {
-   "app": "Wkf0Fx/oCcB4xMZP2bE3OYwZXSnZxQIHJMpeTokQRM5AbeyZ6GisCiIf1O/R/oGv+AWeQv8ygS7j+zeC"
+   "app": "IR9tJGqRNUa1XBurJN5JAMJ7TR/sLDJWQ0zh442GBo8+s8f4lRYGsoF1zHSp6kPqKAy7MAMAHggrCAk2"
   }
  },
  "fpv-sluggers": {
