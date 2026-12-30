@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.7.12",
-  "file": "app-0.7.12.locked",
-  "size": 4807012,
-  "sha": "4a4c40f6b8800f0df967bf72391979c04009cfac284fd73a8bc6760785c1af98",
-  "text": "A new game in test can now come straight to this app: its card shows a Download button.",
+  "version": "0.8.0",
+  "file": "app-0.8.0.locked",
+  "size": 4983434,
+  "sha": "af331ec2d8b3f124b066cfd2f674ce2c5f81431fd4a9b3ef8eeb78b05cd77562",
+  "text": "New Marketplace for games, expansions and tools, with prices and what comes next. Your Library shows what is on this phone, with Play, versions and updates. A downloaded game file can be opened straight in Last Pack.",
   "keys": {
-   "app": "cA31rGcDN2hKCe6rtFm+SYKz4MQDwVCQs8HagRjMsQW3R1iUuqCJR2c0Yn8PkM8phfpKZ5XecL6KWYxr"
+   "app": "MNWUaUMQzNycG6skn07gQytPzVkmlrVdeH+1RptxWxGfbJFxbN7uKSR+rM6rpMzZvjibzY8JgAPdKwmA"
   }
  },
  "fpv-sluggers": {
