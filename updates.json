@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.7.10",
-  "file": "app-0.7.10.locked",
+  "version": "0.7.11",
+  "file": "app-0.7.11.locked",
   "size": 4807012,
-  "sha": "d248fb3217c166fc59b335002c76850db6fdd997426d9b50a2fd149043ddc72e",
-  "text": "New games can join the app without waiting for a new version of it. Works on Android 10, 11 and 12 again.",
+  "sha": "36cd47222fe6bbcd4532591ce0346d5578c331cfa87e52f281ce2c14630dd621",
+  "text": "Updates Standsmith too, also when you added it before our games were signed.",
   "keys": {
-   "app": "EMzwMBJRnLrA8ce40hX2uBK1OJzx8qmlPHRyrTVpPl+F319WOuPNtGYECPBjCgNK/8nrCpFwmSL6LVV6"
+   "app": "yVTeS+5/xqIX32ETjrnDgMIe6BMKX03ifLj5NFko2wQZFIMa96Ue2NdUQwf9NLZhZInf+kECre9uoFKD"
   }
  },
  "fpv-sluggers": {
