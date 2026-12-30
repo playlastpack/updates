@@ -48,5 +48,16 @@
   "keys": {
    "1.9": "taLZ1ECFV0FsE5Geb4p78FrMcHkJCodAOzmejk/deTW4LU2pgFkBNHwkf4ynsMI4XgAVJBZNRqNLFWqd"
   }
+ },
+ "setup": {
+  "version": "1.0.3",
+  "file": "setup-1.0.3.locked",
+  "size": 18034204,
+  "sha": "35749c13171d1f0fb81ee107df5fc24177960f177f6b30431cc782b1b90dca03",
+  "text": "One step on each screen, and the next one opens when it has worked. The Windows step can no longer be missed. Look again, when the goggles are not found.",
+  "sig": "MEUCICNsBixoHtX4jGGoI07pYAwFdcOpA/K9Nj3FyrtrXmvvAiEAkmx2aIitcY5l6FQEWXq1LdsR8a61EkcycH2F98p3+CY=",
+  "keys": {
+   "setup": "B8m9sPUck2fUy82gbiFrRsW/s2QFH95Vy27QAdSX2neGfeOTmjysUycqT28QxAhDqfepnbVbpkk5n7Z7"
+  }
  }
 }
