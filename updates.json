@@ -10,18 +10,19 @@
   }
  },
  "fpv-sluggers": {
-  "version": "1.46",
-  "file": "fpv-sluggers-1.46.locked",
-  "size": 12625106,
-  "sha": "c27b51556d10b3a279eed7677bb1d404875b99511e11e1f7973cdf6cd5a139fa",
-  "text": "Move the parts of the goggles display: Settings, Display in the goggles. Victory and defeat screens. Your health no longer comes back during a fight, and bosses hit harder.",
+  "version": "1.47",
+  "file": "fpv-sluggers-1.47.locked",
+  "size": 12641469,
+  "sha": "a4e498ceceee888b7fd9b91f25f51ea4075d73e8e664ac977e3d94e86d430c79",
+  "text": "Boss size: make the bosses smaller or larger, also during a fight. The fight stands still while the Display panel is open. Bosses hit harder: missiles and rockets cost 20 health, and there is more machine gun fire.",
   "test": true,
   "keys": {
-   "1.40": "ZKXY0jIiV4rzYYF8W6wmhEkR2vxBRXMJgXo+Gb4oo9v+ouDUmpAHQVYanUuh/kQaCIqL1dKY1YJGHjtA",
-   "1.41": "Z9UX4mSPd/B5EutwsGRe88XiuIjCEwgFt71F9UM1QDcxLsIEkACgpp8i7wvcSb/CSYxm6apGq1zDgOTl",
-   "1.42": "MGMDHRQHweTFdl5Yi3JlnZOdUA2a+ZWq2rp4a7Jbi29pOh2BcyG4gNoeBPFjIZ5twkGU5RBPo3X11zET",
-   "1.44": "IYlfOwH8T0cRzjoyiPV7iTgGjVzukWrgB+sTmXqhK71c9xl5q2Ni0eVml2nTReUZRzzZIoWJuL97WS0L",
-   "1.45": "gAXkKWi/r5n+Amv+SkBBNzvzSCtEdYHp4hDZ6k6pvjW8qjPvDdzEz89Ja24HtGYJeUtPOurvmMnKg85w"
+   "1.40": "6kGtlFsKwrDWdWXaAD9Y+26axk1eAyNIvZCC6q3wBNreHMEWe12bbcax1/wHeQkxIanq6PH735BwQdaZ",
+   "1.41": "qMePVODLr8lpYObiPg8zUYtoKlcqx3xcE8Lq7cNdGP91+oq/uff/+wsQk6/Ghcia8wOXp+J9XAG4QSzi",
+   "1.42": "q9wDVKRdvJc/b7KoSzAI+KwwXfRATVHs8dTXeBiEVzEdfpNWz1uy8u1LJeTBITeOI8bCQ4WzhpUOhS7y",
+   "1.44": "17TwKF5SQSNT+00re9gdvMUBVuLnxKCzE+IW8RkhpqscM2iF2c0LuU4HiM4wiesVVqGVrs53P6ToYheR",
+   "1.45": "tdxEt+94IQSvxj2y3mp6FeebRWxyXRCjlqhZF6+7znsXkPsMXMQ8RtKcAtqFGXpM2bf7W6YDiUc3UQBi",
+   "1.46": "mbedcFiY5mWBsRyk2J/bvPwYpNBqNqsv5XHwHzilAh8IDtqxwclgUI/YGoZLJYBOg/FPUCMTIzBlUkNr"
   }
  },
  "standsmith": {
