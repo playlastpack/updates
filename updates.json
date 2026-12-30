@@ -39,14 +39,14 @@
   }
  },
  "fpv-gate-crashers": {
-  "version": "1.9",
-  "file": "fpv-gate-crashers-1.9.locked",
-  "size": 9596116,
-  "sha": "84ae9a7a015c423f0572d66be6056a0bfdd79fdd6d73bc4f0efc0ae2aef27a92",
-  "text": "Gate size: make the gates smaller or larger, also during a race. Free Roam: fly the gates that you already printed, in any order.",
+  "version": "1.12",
+  "file": "fpv-gate-crashers-1.12.locked",
+  "size": 9716462,
+  "sha": "61a9b8940cf4983ba8384cc1c0c0ac9cb7e9636b0e7560af9eb8e7cf4e1af620",
+  "text": "Every mode can be flown without a clock. With a clock, the time counts into minus until you start again. New codes for upright monitors, with the gate on top. Gate sizes from 25%.",
   "test": true,
   "keys": {
-   "1.8": "XiBw7jbXDsXE8cBWIL2DNkfCUJcvK17U0dpUwfhEbFvkkZkA/VujvSumRKCPeI20VPWDMuxpcp3AFGkI"
+   "1.9": "taLZ1ECFV0FsE5Geb4p78FrMcHkJCodAOzmejk/deTW4LU2pgFkBNHwkf4ynsMI4XgAVJBZNRqNLFWqd"
   }
  }
 }
