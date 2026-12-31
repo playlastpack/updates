@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.17",
-  "file": "app-0.8.17.locked",
-  "size": 13802316,
-  "sha": "827abb40f2777c879846cef3504343858e125c0a7156090b3017a76c4d029ac5",
-  "text": "Something you open without goggles can use this phone’s camera, where it offers that.",
+  "version": "0.8.18",
+  "file": "app-0.8.18.locked",
+  "size": 13814799,
+  "sha": "110cb2e2fb77f0eccacd5a9e068fef885fdb8262ff707e1fc64a218dbff67d7f",
+  "text": "Each game has its own page with its news, pictures and expansions. One pairing of your radio can serve several games. New: Wiki and help, in About.",
   "keys": {
-   "app": "ZuG3ZI3B2wi+IVCbEbY2FGhkIiGBoWlPloZwAwMxjdogdG2NXEPGPCotrIbHOwp3gkI5xjMXX+HiDZOc"
+   "app": "MMZzvNIZd7GQn0AfnjBxN3eZo6GA5KZMc68lhBCp/y+0Or8PVwjRWAvIl4wfn3W65jJ1zZggfWi4QKz1"
   }
  },
  "fpv-sluggers": {
