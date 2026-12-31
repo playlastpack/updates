@@ -50,14 +50,14 @@
   }
  },
  "setup": {
-  "version": "1.0.6",
-  "file": "setup-1.0.6.locked",
-  "size": 18037276,
-  "sha": "6c4e4d7ac1de716f9f857ab51792291eb3962e69b68d04b44d8bd9554ddd8dcc",
-  "text": "The texts now speak of our own shop. The first screen says where the games run: inside your goggles.",
-  "sig": "MEQCIFa0WWyMBzikR7QezxycwIWJLoGHg3z/CFUjUxmrnsKRAiBzbbcwMuDKRFcCsQ81i8opZONCH/BaFKQc6rzvjrk3NA==",
+  "version": "1.0.8",
+  "file": "setup-1.0.8.locked",
+  "size": 18181148,
+  "sha": "183fd54f5dabdd8ce7c551e3850c42c453fb7c76b4155731e46086ce66279a79",
+  "text": "The first screen shows in one picture what you need to play. Clearer words in the steps.",
+  "sig": "MEUCIExD2GZcYhlWEWjS0MDOSYdueu1Z6wOU8PrpMrJHiAacAiEAjfseIlX0Qz8BEmC9lqfzYHakCoKstpH/v5jkh3V5xhQ=",
   "keys": {
-   "setup": "eW+kUNjSCgCzVJfqtvK0eK5Eham8xLSmgUs8Squyw7KwzxqRMuPqlEBknbrLgOtcwP4kqR3xm7Rcl7z4"
+   "setup": "ZMSz6zL773ByG+s3MyKCuIHZPW+S26fDLUO+DKLL8pH5a3VQKu8QHGcucdk3bcjKjY9SDR1k0O4+z8qn"
   }
  }
 }
