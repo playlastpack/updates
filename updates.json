@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.13",
-  "file": "app-0.8.13.locked",
+  "version": "0.8.14",
+  "file": "app-0.8.14.locked",
   "size": 13798220,
-  "sha": "e768f87d06977ab61310347749e7727d5ca650a06af70d929272cf6c2c8c4595",
-  "text": "The Marketplace starts with what you need first: Goggles Setup, with Tinkerglass, the phone link and the app under it.",
+  "sha": "b2729532fa98b2df0e3467dd72ae2cbe41c73284a1762c6546dfa4ea932d8d30",
+  "text": "Our own shop: games are bought once, and their fixes and improvements are free. Goggles Setup 1.0.6 is inside.",
   "keys": {
-   "app": "cYM1F3rZbmpke0yn4w81CvVwClPPxYoXfAcKy9VIGx1oeyAanE/2CCfRLgyHkOO6+dpwC3EdtSYcDGQP"
+   "app": "tWjEnbZT3Xj9e6R8vCdaMv7qhjZd6YnSv+fOWpTwKONlgTJ0zzawYlDjpwdyPqHGeMmlWX3oCcF/vCEs"
   }
  },
  "fpv-sluggers": {
