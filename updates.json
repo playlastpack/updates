@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.19",
-  "file": "app-0.8.19.locked",
-  "size": 18468454,
-  "sha": "34ffd1daa6bc7c673abf3d56790903b76190337ab416fb3fe2b614fd7e82f4df",
-  "text": "New players see one picture first: what they need, and that a computer is needed only once. Tests stand only on the page of their game. The wiki has the newest words.",
+  "version": "0.8.20",
+  "file": "app-0.8.20.locked",
+  "size": 18488934,
+  "sha": "69994446f42e7297c1ff296d3a0d20484f008d6b5bf554cc0c4814b87ce9648d",
+  "text": "The app finds your goggles again by itself when their Wi-Fi got lost, for example after a battle New button \"Restart the app\" when the goggles are not found. It then goes on with your game Clearer pictures of what you need",
   "keys": {
-   "app": "Aul+BdETK8jQu0LZNUyCM0c0BL5Fn1WzJoqXoCk4m7uqO+7bYE5WWyO08XxZbXch2FV015TTTfcrYesV"
+   "app": "SbRFwAgVwLQUVru027a4F+mH4WZ0H3uL4d0RTNI4YD4x8whJyvYLZVayELra2T2jZ9+mzN3kl+iVdDBA"
   }
  },
  "fpv-sluggers": {
