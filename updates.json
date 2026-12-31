@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.14",
-  "file": "app-0.8.14.locked",
+  "version": "0.8.15",
+  "file": "app-0.8.15.locked",
   "size": 13798220,
-  "sha": "b2729532fa98b2df0e3467dd72ae2cbe41c73284a1762c6546dfa4ea932d8d30",
-  "text": "Our own shop: games are bought once, and their fixes and improvements are free. Goggles Setup 1.0.6 is inside.",
+  "sha": "b15e0d3bfdfffb4d6d5f8d3817fa6c3808ee2526611be657e536da4635442ef1",
+  "text": "Updates now stand on top, with what is new in each game and one button. The app looks for them each time you open it.",
   "keys": {
-   "app": "tWjEnbZT3Xj9e6R8vCdaMv7qhjZd6YnSv+fOWpTwKONlgTJ0zzawYlDjpwdyPqHGeMmlWX3oCcF/vCEs"
+   "app": "MvY8Bda3bVsdiK6cSwEstzEx2nIzkr28p+b1ILQpOQpX/fYUsZ6EYVG1XBhY+LF3j4MqcbMaEVQovXXv"
   }
  },
  "fpv-sluggers": {
