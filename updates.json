@@ -50,14 +50,14 @@
   }
  },
  "setup": {
-  "version": "1.0.5",
-  "file": "setup-1.0.5.locked",
+  "version": "1.0.6",
+  "file": "setup-1.0.6.locked",
   "size": 18037276,
-  "sha": "ac3515a96a0b0ba21ee64183e2a64c8873ed221ee7d2eb68a65f9eba83746cde",
-  "text": "The first screen says what you need, in order: Tinkerglass, our phone link, the Last Pack app, and the FPV games.",
-  "sig": "MEQCIGLnmhz/VbaleSqaGu0r3OJ0ddqT65AzPiJsAi9CmDKPAiASacwIGnl1vjuF6esOg2gFDFECGm9TfquIkqtlFP/5PA==",
+  "sha": "6c4e4d7ac1de716f9f857ab51792291eb3962e69b68d04b44d8bd9554ddd8dcc",
+  "text": "The texts now speak of our own shop. The first screen says where the games run: inside your goggles.",
+  "sig": "MEQCIFa0WWyMBzikR7QezxycwIWJLoGHg3z/CFUjUxmrnsKRAiBzbbcwMuDKRFcCsQ81i8opZONCH/BaFKQc6rzvjrk3NA==",
   "keys": {
-   "setup": "Jwc+ipUQaEXLk9L1ng5hBoBWFisl1jzLuYR4O/m+dptUZuACwc/XAklWhuZ3bGIvmBXFAV//RMbNkYae"
+   "setup": "eW+kUNjSCgCzVJfqtvK0eK5Eham8xLSmgUs8Squyw7KwzxqRMuPqlEBknbrLgOtcwP4kqR3xm7Rcl7z4"
   }
  }
 }
