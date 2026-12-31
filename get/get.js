@@ -1,7 +1,7 @@
 // updates.playlastpack.com/get/#ID.SECRET: asks for the key of the newest file, loads the locked file from our update address, unlocks it here, adds the file number and saves the ZIP.
-const W = document.currentScript.dataset.worker, $ = i => document.getElementById(i), NAMES = { 'fpv-sluggers': 'FPV Sluggers', 'fpv-gate-crashers': 'FPV Gate Crashers', 'fpv-age-cores': 'FPV Age Cores', standsmith: 'Standsmith', app: 'Last Pack', setup: 'Last Pack Goggles Setup' }, ZIP = ['zip', 'application/zip'], KIND = { app: ['apk', 'application/vnd.android.package-archive'], setup: ['exe', 'application/octet-stream'] }
-const m = /^#([a-z0-9-]{2,40})\.([A-Za-z0-9_-]{22,64})$/.exec(location.hash), phone = /Android/.test(navigator.userAgent), inApp = /; wv\)|Patreon|FBAN|FBAV|Instagram|Discord/i.test(navigator.userAgent), say = t => { $('say').textContent = t }
-const WHY = { 404: 'This link doesn’t work. Open it again from your purchase on Patreon.', 410: 'This link has ended. The new one is in your purchase on Patreon.', 503: 'There is no version to download right now. Please come back later.', 429: 'Too many downloads today. Please come back tomorrow.' }, TRY = 'It didn’t work. Check your internet and try again.'
+const W = document.currentScript.dataset.worker, $ = i => document.getElementById(i), NAMES = { 'fpv-sluggers': 'FPV Sluggers', standsmith: 'Standsmith', app: 'Last Pack', setup: 'Last Pack Goggles Setup' }, ZIP = ['zip', 'application/zip'], KIND = { app: ['apk', 'application/vnd.android.package-archive'], setup: ['exe', 'application/octet-stream'] }
+const m = /^#([a-z0-9-]{2,40})\.([A-Za-z0-9_-]{22,64})$/.exec(location.hash), phone = /Android/.test(navigator.userAgent), inApp = /; wv\)|Patreon|FBAN|FBAV|Instagram|Discord/i.test(navigator.userAgent), say = t => { $('say').textContent = t }, NAME = m && (NAMES[m[1]] || 'Last Pack game') // names that are not announced stay out of this public file
+const WHY = { 404: 'This link doesn’t work. Open it again from your purchase.', 410: 'This link has ended. The new one is with your purchase.', 503: 'There is no version to download right now. Please come back later.', 429: 'Too many downloads today. Please come back tomorrow.' }, TRY = 'It didn’t work. Check your internet and try again.'
 const ask = async what => { const r = await fetch(W, { method: 'POST', headers: { 'content-type': 'text/plain' }, body: `${m[1]} ${m[2]} ${what}`, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer' }); if (!r.ok) throw { why: WHY[r.status] || TRY }; return r.json() }
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), CRC = Uint32Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ n >>> 1 : n >>> 1; return n }), crc = b => { let c = ~0; for (const x of b) c = CRC[(c ^ x) & 255] ^ c >>> 8; return ~c >>> 0 }
 async function open(f, id) {
@@ -24,12 +24,12 @@ const fail = e => { say(e?.why || TRY); $('go').disabled = $('src').disabled = f
 async function get(what) {
   $('go').disabled = $('src').disabled = true; say('Downloading. Keep this page open.')
   try {
-    const f = await ask(what), z = await open(f, m[1]), base = `${NAMES[m[1]].replace(/ /g, '-')}-${f.version}`; [end, type] = what === 'file' && KIND[m[1]] || ZIP; save(f.number ? add(z, f.number) : [z], `${base}${what === 'source' ? '-source' : ''}.${end}`, type); say('Your download is ready.')
+    const f = await ask(what), z = await open(f, m[1]), base = `${NAME.replace(/ /g, '-')}-${f.version}`; [end, type] = what === 'file' && KIND[m[1]] || ZIP; save(f.number ? add(z, f.number) : [z], `${base}${what === 'source' ? '-source' : ''}.${end}`, type); say('Your download is ready.')
     if (what === 'file') { $('how').textContent = m[1] === 'app' ? 'Open the file on your Android phone and allow the install.' : m[1] === 'setup' ? 'Open the file on your Windows computer.' : phone ? 'Open the file and choose Last Pack. The game is then in your Library.' : 'Unpack the ZIP and open START-HERE. On an Android phone, open this link on the phone.'; $('next').hidden = false } $('go').disabled = $('src').disabled = false
   } catch (e) { fail(e) }
 }
-if (!m || !NAMES[m[1]]) say(WHY[404]); else {
-  $('name').textContent = NAMES[m[1]]; document.title = `${NAMES[m[1]]} download`
+if (!m) say(WHY[404]); else {
+  $('name').textContent = NAME; document.title = `${NAME} download`
   if (inApp) say('Open this page in Chrome: use the menu at the top, then “Open in browser”.'); else ask('look').then(f => { say(`Version ${f.version}, ${Math.ceil(f.size / 1e6)} MB`); $('go').hidden = false; $('src').hidden = !f.source }).catch(fail)
   $('go').onclick = () => get('file'); $('src').onclick = () => get('source')
 }
