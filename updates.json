@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.20",
-  "file": "app-0.8.20.locked",
+  "version": "0.8.21",
+  "file": "app-0.8.21.locked",
   "size": 18488934,
-  "sha": "69994446f42e7297c1ff296d3a0d20484f008d6b5bf554cc0c4814b87ce9648d",
-  "text": "The app finds your goggles again by itself when their Wi-Fi got lost, for example after a battle New button \"Restart the app\" when the goggles are not found. It then goes on with your game Clearer pictures of what you need",
+  "sha": "013ac9a8868abe41ed79675f98b816eb27a335508dea500ca6da44b44c3ad1fc",
+  "text": "The screen no longer turns by itself while a game uses the phone's camera. Hold the phone upright or sideways before you start. The wiki now helps when your goggles are not found.",
   "keys": {
-   "app": "SbRFwAgVwLQUVru027a4F+mH4WZ0H3uL4d0RTNI4YD4x8whJyvYLZVayELra2T2jZ9+mzN3kl+iVdDBA"
+   "app": "tF4vOMzWCq3GUvxsTcilPW5F6wsSMJugpHjkoaRgZdRLyStqn8NhJurX+8uKy6TLHiVBTmGqTBLUQbZ+"
   }
  },
  "fpv-sluggers": {
