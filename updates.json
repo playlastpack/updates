@@ -50,14 +50,14 @@
   }
  },
  "setup": {
-  "version": "1.0.4",
-  "file": "setup-1.0.4.locked",
-  "size": 18036764,
-  "sha": "3433ef2402af089389b12fe49a4c905362c90ac737064790cb30671f7c669c0d",
-  "text": "It can add analog video now, for new goggles and for ones that are set up already.",
-  "sig": "MEUCIDV9sExUS5biUrTMyLox8waGEllqZQKRz+8vQQBhv1SCAiEA1hDaI6/6MniRsOKc26wYusLCChxUZ3irX/bwkqIri90=",
+  "version": "1.0.5",
+  "file": "setup-1.0.5.locked",
+  "size": 18037276,
+  "sha": "ac3515a96a0b0ba21ee64183e2a64c8873ed221ee7d2eb68a65f9eba83746cde",
+  "text": "The first screen says what you need, in order: Tinkerglass, our phone link, the Last Pack app, and the FPV games.",
+  "sig": "MEQCIGLnmhz/VbaleSqaGu0r3OJ0ddqT65AzPiJsAi9CmDKPAiASacwIGnl1vjuF6esOg2gFDFECGm9TfquIkqtlFP/5PA==",
   "keys": {
-   "setup": "RtUs3Akfwp5oyPohzsNXsPPwz80zhY4K5AVh1IzhcXkg1cwMaEmQLPXRLintJm3jtkOBPIq916gf5y70"
+   "setup": "Jwc+ipUQaEXLk9L1ng5hBoBWFisl1jzLuYR4O/m+dptUZuACwc/XAklWhuZ3bGIvmBXFAV//RMbNkYae"
   }
  }
 }
