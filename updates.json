@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.16",
-  "file": "app-0.8.16.locked",
+  "version": "0.8.17",
+  "file": "app-0.8.17.locked",
   "size": 13802316,
-  "sha": "da4f8acd9d927f733569fd0279e1c2c5b4487073e594ae2347ca1ae2edb138ad",
-  "text": "New games and tools stand first in your Library, with a Download button.",
+  "sha": "827abb40f2777c879846cef3504343858e125c0a7156090b3017a76c4d029ac5",
+  "text": "Something you open without goggles can use this phone’s camera, where it offers that.",
   "keys": {
-   "app": "V095gFN6qziKRUNupa6Cv+tGOzHGGeWDCy/ehPhjLCpd9eEEDKaFK0e0AwybAZmKkg1c4tHChZPnhROR"
+   "app": "ZuG3ZI3B2wi+IVCbEbY2FGhkIiGBoWlPloZwAwMxjdogdG2NXEPGPCotrIbHOwp3gkI5xjMXX+HiDZOc"
   }
  },
  "fpv-sluggers": {
