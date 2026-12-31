@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.11",
-  "file": "app-0.8.11.locked",
-  "size": 13736780,
-  "sha": "af7ef9c3763057b96cd3b43a40c3b9ef3ffd38fc44ec1fa77d2423ae78742748",
-  "text": "Your radio on the phone's cable now reaches every game with all its switches. Do the switch check in each game once more. Update everything: one button in the Library brings all your games and then the app up to date. The start says what you need, in order. Goggles Setup 1.0.5 is inside.",
+  "version": "0.8.12",
+  "file": "app-0.8.12.locked",
+  "size": 13835084,
+  "sha": "3e13464ab7f34a8dec5865a3b321ca24631cda71267c8505d367e327a2c3ae17",
+  "text": "The new picture of FPV Age Cores in the Marketplace.",
   "keys": {
-   "app": "l9sBnKr3Am0AmU+IJjkO7qlsBZ1dYtRF/e+SrT0hmof9hYr3AQZbgDpBh0IU1WCFyy7Km+yqzeCsLXbn"
+   "app": "siaIt3hqhQvJoT5F570dD7zcQPrmeLSADRnEH1Hzq9aeplXGGvADMoG2XkfQw/b7+WQ53YDqD64tprZZ"
   }
  },
  "fpv-sluggers": {
