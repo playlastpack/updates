@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.9",
-  "file": "app-0.8.9.locked",
-  "size": 13732618,
-  "sha": "321ca0ebd51d3d737194608ad1321d57a869ac17f0737feb486cb7e6612721f2",
-  "text": "The goggles setup inside can now add analog video. Clearer words about Phone link in the goggles.",
+  "version": "0.8.11",
+  "file": "app-0.8.11.locked",
+  "size": 13736780,
+  "sha": "af7ef9c3763057b96cd3b43a40c3b9ef3ffd38fc44ec1fa77d2423ae78742748",
+  "text": "Your radio on the phone's cable now reaches every game with all its switches. Do the switch check in each game once more. Update everything: one button in the Library brings all your games and then the app up to date. The start says what you need, in order. Goggles Setup 1.0.5 is inside.",
   "keys": {
-   "app": "/zEU1ytMXBV2dSk4gU3ui/7a9z9EXoBQ7kgB7WSiinDGJsyaWjAgz6Q6FSvAU9uvOtYXXLhj67kQsQri"
+   "app": "l9sBnKr3Am0AmU+IJjkO7qlsBZ1dYtRF/e+SrT0hmof9hYr3AQZbgDpBh0IU1WCFyy7Km+yqzeCsLXbn"
   }
  },
  "fpv-sluggers": {
