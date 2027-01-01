@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.21",
-  "file": "app-0.8.21.locked",
-  "size": 18488934,
-  "sha": "013ac9a8868abe41ed79675f98b816eb27a335508dea500ca6da44b44c3ad1fc",
-  "text": "The screen no longer turns by itself while a game uses the phone's camera. Hold the phone upright or sideways before you start. The wiki now helps when your goggles are not found.",
+  "version": "0.8.22",
+  "file": "app-0.8.22.locked",
+  "size": 18497265,
+  "sha": "08fa959fd51a1bc12a23d6486db78ea6f69fe063db736d0215eaac2ff387ff46",
+  "text": "On small phones the fire buttons no longer cover Stop in FPV Sluggers. The wiki inside the app is up to date.",
   "keys": {
-   "app": "tF4vOMzWCq3GUvxsTcilPW5F6wsSMJugpHjkoaRgZdRLyStqn8NhJurX+8uKy6TLHiVBTmGqTBLUQbZ+"
+   "app": "2QEh3at2Ug/ufCZlI5IRTcOZsv92ln+BBRYQokxM1wjt4+/tpYX0C/1qfal2gZbAn8ST3zzwyxe1L+MH"
   }
  },
  "fpv-sluggers": {
